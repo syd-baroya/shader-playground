@@ -1,0 +1,41 @@
+# === C++ build artifacts ===
+cpp-viewer/[Bb]uild/
+cpp-viewer/[Bb]uilds/
+cpp-viewer/build/
+cpp-viewer/builds/
+cpp-viewer/bin/
+cpp-viewer/*.o
+cpp-viewer/*.obj
+cpp-viewer/*.exe
+cpp-viewer/CMakeFiles/
+cpp-viewer/CMakeCache.txt
+cpp-viewer/Makefile
+cpp-viewer/*.vcxproj*
+cpp-viewer/.vs/
+cpp-viewer/*.sln
+cpp-viewer/*.suo
+cpp-viewer/x64/
+cpp-viewer/Debug/
+cpp-viewer/Release/
+cpp-viewer/*.user
+cpp-viewer/CMakeCache.txt
+
+
+# === Web artifacts ===
+web-viewer/node_modules/
+web-viewer/dist/
+web-viewer/.next/
+web-viewer/.vite/
+
+# === OS and Editor junk ===
+.DS_Store
+Thumbs.db
+*.log
+
+# === Shader playground public assets (if not checked in) ===
+web-viewer/public/shaders/
+web-viewer/public/assets/
+
+# personal project notes and script
+shader_portfolio_setup.txt
+scripts/copy-shaders.js
